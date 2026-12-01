@@ -1,0 +1,177 @@
+about:
+  description: "A Git-compatible VCS that is both simple and powerful"
+  license: Apache-2.0
+  homepage: https://jj-vcs.dev
+  head: 8054d1e
+  archived: false
+  latestVersion: "v0.47.1"
+  latestRelease: "v0.47.1"
+  latestPrerelease: "v0.4.0"
+  collectedAt: 2026-12-01T16:13:11Z
+timeline:
+  created: 2020-12-18
+  lastCommit: 2026-12-01
+  lastVersion: 2026-11-05
+  lastRelease: 2026-11-05
+  lastPrerelease: 2022-04-03
+popularity:
+  star: 32709
+  watcher: 100
+  fork: 1307
+  release: 56
+  contributor: 408
+  pullRequest: 7686
+  issue: 2354
+language:
+  Rust: 10263592
+  Python: 39788
+  MDX: 35693
+  JavaScript: 14865
+  Nix: 7524
+  Astro: 5017
+  CSS: 562
+  TypeScript: 540
+totalBytes: 10367581
+recent:
+  last30d:
+    since: 2026-11-01
+    release: 2
+    mergedPR: 143
+    openPR: 38
+    closedIssue: 12
+    openIssue: 51
+    commit: 205
+  last60d:
+    since: 2026-10-02
+    release: 3
+    mergedPR: 276
+    openPR: 78
+    closedIssue: 34
+    openIssue: 71
+    commit: 499
+  last90d:
+    since: 2026-09-02
+    release: 5
+    mergedPR: 349
+    openPR: 125
+    closedIssue: 47
+    openIssue: 92
+    commit: 629
+  last180d:
+    since: 2026-06-04
+    release: 8
+    mergedPR: 582
+    openPR: 186
+    closedIssue: 106
+    openIssue: 137
+    commit: 962
+  last360d:
+    since: 2025-12-06
+    release: 13
+    mergedPR: 1219
+    openPR: 277
+    closedIssue: 295
+    openIssue: 302
+    commit: 1910
+  last720d:
+    since: 2024-12-11
+    release: 27
+    mergedPR: 2835
+    openPR: 386
+    closedIssue: 852
+    openIssue: 625
+    commit: 4743
+total:
+  release: 56
+  mergedPR: 6423
+  openPR: 430
+  closedIssue: 1517
+  openIssue: 837
+  commit: 12397
+---
+path: /home/runner/.x-repo/github.com/jj-vcs/jj
+collectedAt: 2026-12-01T16:13:39Z
+loc:
+  Rust:
+    code: 234830
+    comments: 20105
+    blanks: 22191
+    files: 462
+  Json:
+    code: 9286
+    comments: 0
+    blanks: 0
+    files: 4
+  Toml:
+    code: 2095
+    comments: 417
+    blanks: 275
+    files: 86
+  Yaml:
+    code: 961
+    comments: 28
+    blanks: 101
+    files: 3
+  Python:
+    code: 896
+    comments: 25
+    blanks: 143
+    files: 3
+  Svg:
+    code: 720
+    comments: 5
+    blanks: 0
+    files: 10
+  JavaScript:
+    code: 329
+    comments: 72
+    blanks: 49
+    files: 5
+  Sh:
+    code: 284
+    comments: 59
+    blanks: 63
+    files: 8
+  Pest:
+    code: 280
+    comments: 67
+    blanks: 50
+    files: 3
+  Protobuf:
+    code: 218
+    comments: 137
+    blanks: 52
+    files: 7
+  Nix:
+    code: 156
+    comments: 55
+    blanks: 24
+    files: 2
+  TypeScript:
+    code: 22
+    comments: 0
+    blanks: 2
+    files: 2
+  Css:
+    code: 15
+    comments: 1
+    blanks: 2
+    files: 1
+  Markdown:
+    code: 0
+    comments: 22695
+    blanks: 7807
+    files: 135
+  Text:
+    code: 0
+    comments: 77
+    blanks: 1
+    files: 1
+total:
+  code: 252199
+  comments: 54347
+  blanks: 32179
+  files: 732
+---
+
+---
