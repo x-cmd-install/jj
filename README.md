@@ -14,19 +14,19 @@ x install jj
 
 ## Code insight
 
-Total: **250,182** lines of code across **558** files in the top 5 languages.
+Total: **250,581** lines of code across **558** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Rust | 234,920 | 20,112 | 22,203 | 462 |
-| Json | 9,286 | 0 | 0 | 4 |
+| Json | 9,685 | 0 | 0 | 4 |
 | Toml | 2,095 | 417 | 275 | 86 |
 | Yaml | 961 | 28 | 101 | 3 |
 | Python | 896 | 25 | 143 | 3 |
 
 ## OpenSSF Scorecard
 
-Overall score: **7.3 / 10**
+Overall score: **7.4 / 10**
 
 Lowest-scoring checks:
 
@@ -42,40 +42,40 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v0.47.1` (2026-11-05)
-- **Last commit**: 2026-12-02
+- **Latest**: `v0.48.0` (2026-12-03)
+- **Last commit**: 2026-12-03
 - **Assets in release**: 7
 
 ## Popularity
 
-- **Stars**: 32,722 · **Forks**: 1,312 · **Open issues**: 2,359 · **Contributors**: 410
+- **Stars**: 32,744 · **Forks**: 1,317 · **Open issues**: 2,359 · **Contributors**: 410
 
 ## Totals (cumulative)
 
-- **Releases**: 56 · **Merged PRs**: 6426 · **Open PRs**: 429 · **Closed issues**: 1517 · **Open issues**: 842 · **Commits**: 12401
+- **Releases**: 57 · **Merged PRs**: 6430 · **Open PRs**: 430 · **Closed issues**: 1517 · **Open issues**: 842 · **Commits**: 12405
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 2 | 142 | 37 | 12 | 54 | 208 |
-| last60d | 2026-10-03 | 3 | 277 | 77 | 33 | 76 | 503 |
-| 90d | 2026-09-03 | 5 | 348 | 124 | 45 | 96 | 633 |
-| last180d | 2026-06-05 | 7 | 583 | 184 | 104 | 142 | 966 |
-| 360d | 2025-12-07 | 13 | 1221 | 276 | 293 | 306 | 1914 |
-| last720d | 2024-12-12 | 27 | 2831 | 385 | 848 | 630 | 4734 |
+| 30d | 2026-11-04 | 3 | 130 | 37 | 9 | 52 | 212 |
+| last60d | 2026-10-05 | 4 | 274 | 73 | 32 | 74 | 507 |
+| 90d | 2026-09-05 | 4 | 347 | 123 | 45 | 95 | 637 |
+| last180d | 2026-06-07 | 8 | 586 | 181 | 104 | 137 | 970 |
+| 360d | 2025-12-09 | 14 | 1209 | 276 | 290 | 306 | 1918 |
+| last720d | 2024-12-14 | 28 | 2831 | 386 | 846 | 630 | 4726 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [jj-v0.47.1-aarch64-apple-darwin.tar.gz](https://github.com/jj-vcs/jj/releases/download/v0.47.1/jj-v0.47.1-aarch64-apple-darwin.tar.gz) | 10.1 MiB | `native/darwin/arm64` |
-| [jj-v0.47.1-aarch64-pc-windows-msvc.zip](https://github.com/jj-vcs/jj/releases/download/v0.47.1/jj-v0.47.1-aarch64-pc-windows-msvc.zip) | 9.5 MiB | `native/win/arm64` |
-| [jj-v0.47.1-aarch64-unknown-linux-musl.tar.gz](https://github.com/jj-vcs/jj/releases/download/v0.47.1/jj-v0.47.1-aarch64-unknown-linux-musl.tar.gz) | 10.5 MiB | `native/linux/arm64/musl` |
-| [jj-v0.47.1-docs-html.tar.gz](https://github.com/jj-vcs/jj/releases/download/v0.47.1/jj-v0.47.1-docs-html.tar.gz) | 1.9 MiB | `native/unknown` |
-| [jj-v0.47.1-x86_64-apple-darwin.tar.gz](https://github.com/jj-vcs/jj/releases/download/v0.47.1/jj-v0.47.1-x86_64-apple-darwin.tar.gz) | 10.8 MiB | `native/darwin/x64` |
-| [jj-v0.47.1-x86_64-pc-windows-msvc.zip](https://github.com/jj-vcs/jj/releases/download/v0.47.1/jj-v0.47.1-x86_64-pc-windows-msvc.zip) | 10.3 MiB | `native/win/x64` |
-| [jj-v0.47.1-x86_64-unknown-linux-musl.tar.gz](https://github.com/jj-vcs/jj/releases/download/v0.47.1/jj-v0.47.1-x86_64-unknown-linux-musl.tar.gz) | 11.2 MiB | `native/linux/x64/musl` |
+| [jj-v0.48.0-aarch64-apple-darwin.tar.gz](https://github.com/jj-vcs/jj/releases/download/v0.48.0/jj-v0.48.0-aarch64-apple-darwin.tar.gz) | 10.6 MiB | `native/darwin/arm64` |
+| [jj-v0.48.0-aarch64-pc-windows-msvc.zip](https://github.com/jj-vcs/jj/releases/download/v0.48.0/jj-v0.48.0-aarch64-pc-windows-msvc.zip) | 10.0 MiB | `native/win/arm64` |
+| [jj-v0.48.0-aarch64-unknown-linux-musl.tar.gz](https://github.com/jj-vcs/jj/releases/download/v0.48.0/jj-v0.48.0-aarch64-unknown-linux-musl.tar.gz) | 11.0 MiB | `native/linux/arm64/musl` |
+| [jj-v0.48.0-docs-html.tar.gz](https://github.com/jj-vcs/jj/releases/download/v0.48.0/jj-v0.48.0-docs-html.tar.gz) | 1.9 MiB | `native/unknown` |
+| [jj-v0.48.0-x86_64-apple-darwin.tar.gz](https://github.com/jj-vcs/jj/releases/download/v0.48.0/jj-v0.48.0-x86_64-apple-darwin.tar.gz) | 11.3 MiB | `native/darwin/x64` |
+| [jj-v0.48.0-x86_64-pc-windows-msvc.zip](https://github.com/jj-vcs/jj/releases/download/v0.48.0/jj-v0.48.0-x86_64-pc-windows-msvc.zip) | 10.9 MiB | `native/win/x64` |
+| [jj-v0.48.0-x86_64-unknown-linux-musl.tar.gz](https://github.com/jj-vcs/jj/releases/download/v0.48.0/jj-v0.48.0-x86_64-unknown-linux-musl.tar.gz) | 11.7 MiB | `native/linux/x64/musl` |
 
 ## Improve this data
 
@@ -86,4 +86,4 @@ Install metadata for jj lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T22:43:04Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T02:21:19Z._
