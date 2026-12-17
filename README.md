@@ -14,11 +14,11 @@ x install jj
 
 ## Code insight
 
-Total: **250,955** lines of code across **562** files in the top 5 languages.
+Total: **251,492** lines of code across **562** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 235,709 | 20,136 | 22,249 | 462 |
+| Rust | 236,246 | 20,164 | 22,286 | 462 |
 | Json | 9,730 | 0 | 0 | 4 |
 | Toml | 2,080 | 385 | 265 | 85 |
 | Python | 896 | 25 | 143 | 3 |
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 32,916 · **Forks**: 1,332 · **Open issues**: 2,372 · **Contributors**: 416
+- **Stars**: 32,926 · **Forks**: 1,333 · **Open issues**: 2,372 · **Contributors**: 417
 
 ## Totals (cumulative)
 
-- **Releases**: 57 · **Merged PRs**: 6489 · **Open PRs**: 462 · **Closed issues**: 1535 · **Open issues**: 837 · **Commits**: 12506
+- **Releases**: 57 · **Merged PRs**: 6498 · **Open PRs**: 457 · **Closed issues**: 1537 · **Open issues**: 835 · **Commits**: 12528
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 1 | 106 | 67 | 18 | 46 | 136 |
-| last60d | 2026-10-17 | 3 | 282 | 100 | 37 | 70 | 460 |
-| 90d | 2026-09-17 | 4 | 375 | 131 | 54 | 81 | 685 |
-| last180d | 2026-06-19 | 8 | 625 | 205 | 112 | 134 | 1032 |
-| 360d | 2025-12-21 | 14 | 1219 | 305 | 292 | 289 | 1936 |
-| last720d | 2024-12-26 | 28 | 2838 | 418 | 844 | 622 | 4738 |
+| 30d | 2026-11-17 | 1 | 107 | 60 | 20 | 44 | 149 |
+| last60d | 2026-10-18 | 3 | 287 | 95 | 39 | 68 | 480 |
+| 90d | 2026-09-18 | 4 | 384 | 125 | 56 | 79 | 707 |
+| last180d | 2026-06-20 | 8 | 633 | 201 | 114 | 132 | 1054 |
+| 360d | 2025-12-22 | 14 | 1221 | 299 | 290 | 285 | 1958 |
+| last720d | 2024-12-27 | 28 | 2844 | 413 | 845 | 620 | 4759 |
 
 ## Release assets
 
@@ -86,4 +86,4 @@ Install metadata for jj lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T14:04:34Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T07:55:10Z._
