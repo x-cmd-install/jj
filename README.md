@@ -32,7 +32,7 @@ Lowest-scoring checks:
 
 - **Packaging** (-1/10) — packaging workflow not detected
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-- **Fuzzing** (0/10) — project is not fuzzed
+- **Signed-Releases** (0/10) — Project has not signed or included provenance with any releases.
 
 ## Source
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.48.0` (2026-12-03)
-- **Last commit**: 2026-12-16
+- **Last commit**: 2026-12-18
 - **Assets in release**: 7
 
 ## Popularity
 
-- **Stars**: 32,926 · **Forks**: 1,333 · **Open issues**: 2,372 · **Contributors**: 417
+- **Stars**: 32,936 · **Forks**: 1,335 · **Open issues**: 2,372 · **Contributors**: 417
 
 ## Totals (cumulative)
 
-- **Releases**: 57 · **Merged PRs**: 6498 · **Open PRs**: 457 · **Closed issues**: 1537 · **Open issues**: 835 · **Commits**: 12528
+- **Releases**: 57 · **Merged PRs**: 6499 · **Open PRs**: 461 · **Closed issues**: 1538 · **Open issues**: 834 · **Commits**: 12529
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 1 | 107 | 60 | 20 | 44 | 149 |
-| last60d | 2026-10-18 | 3 | 287 | 95 | 39 | 68 | 480 |
-| 90d | 2026-09-18 | 4 | 384 | 125 | 56 | 79 | 707 |
-| last180d | 2026-06-20 | 8 | 633 | 201 | 114 | 132 | 1054 |
-| 360d | 2025-12-22 | 14 | 1221 | 299 | 290 | 285 | 1958 |
-| last720d | 2024-12-27 | 28 | 2844 | 413 | 845 | 620 | 4759 |
+| 30d | 2026-11-18 | 1 | 103 | 62 | 20 | 43 | 150 |
+| last60d | 2026-10-19 | 3 | 283 | 99 | 40 | 65 | 481 |
+| 90d | 2026-09-19 | 4 | 384 | 128 | 57 | 78 | 708 |
+| last180d | 2026-06-21 | 8 | 632 | 204 | 115 | 131 | 1055 |
+| 360d | 2025-12-23 | 14 | 1216 | 302 | 289 | 283 | 1959 |
+| last720d | 2024-12-28 | 28 | 2843 | 417 | 845 | 618 | 4757 |
 
 ## Release assets
 
@@ -86,4 +86,4 @@ Install metadata for jj lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T07:55:10Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T05:18:57Z._
