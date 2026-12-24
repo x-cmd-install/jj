@@ -14,12 +14,12 @@ x install jj
 
 ## Code insight
 
-Total: **252,108** lines of code across **562** files in the top 5 languages.
+Total: **252,506** lines of code across **562** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 236,947 | 20,200 | 22,346 | 462 |
-| Json | 9,662 | 0 | 0 | 4 |
+| Rust | 237,369 | 20,224 | 22,385 | 462 |
+| Json | 9,638 | 0 | 0 | 4 |
 | Toml | 2,084 | 385 | 266 | 85 |
 | Python | 896 | 25 | 143 | 3 |
 | Svg | 717 | 5 | 0 | 8 |
@@ -32,7 +32,7 @@ Lowest-scoring checks:
 
 - **Packaging** (-1/10) — packaging workflow not detected
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-- **Vulnerabilities** (0/10) — 16 existing vulnerabilities detected
+- **Vulnerabilities** (0/10) — 14 existing vulnerabilities detected
 
 ## Source
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.48.0` (2026-12-03)
-- **Last commit**: 2026-12-22
+- **Last commit**: 2026-12-24
 - **Assets in release**: 7
 
 ## Popularity
 
-- **Stars**: 32,990 · **Forks**: 1,338 · **Open issues**: 2,377 · **Contributors**: 420
+- **Stars**: 33,007 · **Forks**: 1,338 · **Open issues**: 2,378 · **Contributors**: 420
 
 ## Totals (cumulative)
 
-- **Releases**: 57 · **Merged PRs**: 6524 · **Open PRs**: 455 · **Closed issues**: 1545 · **Open issues**: 832 · **Commits**: 12583
+- **Releases**: 57 · **Merged PRs**: 6531 · **Open PRs**: 454 · **Closed issues**: 1546 · **Open issues**: 832 · **Commits**: 12592
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 1 | 101 | 57 | 24 | 40 | 143 |
-| last60d | 2026-10-24 | 3 | 282 | 88 | 43 | 63 | 488 |
-| 90d | 2026-09-24 | 4 | 385 | 124 | 60 | 74 | 715 |
-| last180d | 2026-06-26 | 8 | 643 | 196 | 116 | 128 | 1093 |
-| 360d | 2025-12-28 | 14 | 1230 | 299 | 289 | 281 | 1985 |
-| last720d | 2025-01-02 | 28 | 2850 | 411 | 845 | 609 | 4792 |
+| 30d | 2026-11-24 | 1 | 103 | 56 | 25 | 38 | 150 |
+| last60d | 2026-10-25 | 3 | 286 | 83 | 40 | 60 | 495 |
+| 90d | 2026-09-25 | 4 | 391 | 124 | 61 | 74 | 722 |
+| last180d | 2026-06-27 | 8 | 648 | 196 | 116 | 128 | 1100 |
+| 360d | 2025-12-29 | 14 | 1230 | 297 | 288 | 278 | 1994 |
+| last720d | 2025-01-03 | 27 | 2847 | 410 | 840 | 609 | 4787 |
 
 ## Release assets
 
@@ -86,4 +86,4 @@ Install metadata for jj lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T06:16:33Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T06:05:37Z._
