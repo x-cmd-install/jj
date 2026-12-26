@@ -14,11 +14,11 @@ x install jj
 
 ## Code insight
 
-Total: **252,506** lines of code across **562** files in the top 5 languages.
+Total: **252,699** lines of code across **562** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 237,369 | 20,224 | 22,385 | 462 |
+| Rust | 237,562 | 20,238 | 22,419 | 462 |
 | Json | 9,638 | 0 | 0 | 4 |
 | Toml | 2,084 | 385 | 266 | 85 |
 | Python | 896 | 25 | 143 | 3 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.48.0` (2026-12-03)
-- **Last commit**: 2026-12-24
+- **Last commit**: 2026-12-26
 - **Assets in release**: 7
 
 ## Popularity
 
-- **Stars**: 33,007 · **Forks**: 1,338 · **Open issues**: 2,378 · **Contributors**: 420
+- **Stars**: 33,027 · **Forks**: 1,342 · **Open issues**: 2,378 · **Contributors**: 420
 
 ## Totals (cumulative)
 
-- **Releases**: 57 · **Merged PRs**: 6531 · **Open PRs**: 454 · **Closed issues**: 1546 · **Open issues**: 832 · **Commits**: 12592
+- **Releases**: 57 · **Merged PRs**: 6535 · **Open PRs**: 456 · **Closed issues**: 1546 · **Open issues**: 832 · **Commits**: 12605
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 1 | 103 | 56 | 25 | 38 | 150 |
-| last60d | 2026-10-25 | 3 | 286 | 83 | 40 | 60 | 495 |
-| 90d | 2026-09-25 | 4 | 391 | 124 | 61 | 74 | 722 |
-| last180d | 2026-06-27 | 8 | 648 | 196 | 116 | 128 | 1100 |
-| 360d | 2025-12-29 | 14 | 1230 | 297 | 288 | 278 | 1994 |
-| last720d | 2025-01-03 | 27 | 2847 | 410 | 840 | 609 | 4787 |
+| 30d | 2026-11-26 | 1 | 103 | 59 | 11 | 18 | 163 |
+| last60d | 2026-10-27 | 3 | 279 | 83 | 37 | 57 | 508 |
+| 90d | 2026-09-27 | 4 | 391 | 125 | 61 | 72 | 735 |
+| last180d | 2026-06-29 | 8 | 645 | 197 | 115 | 125 | 1113 |
+| 360d | 2025-12-31 | 14 | 1226 | 298 | 282 | 277 | 2007 |
+| last720d | 2025-01-05 | 27 | 2845 | 412 | 837 | 607 | 4781 |
 
 ## Release assets
 
@@ -86,4 +86,4 @@ Install metadata for jj lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T06:05:37Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T05:53:01Z._
